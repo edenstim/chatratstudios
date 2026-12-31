@@ -137,7 +137,7 @@ nav a{white-space:nowrap}
 .clip{position:relative;margin:0;overflow:hidden;background:#000}.game .clip{margin-top:clamp(10px,calc(1.2*var(--vw)),24px)}
 .clip video{display:block;width:100%;height:auto}.clip video{aspect-ratio:1920/804;object-fit:cover}
 .clip figcaption{position:absolute;left:0;right:0;bottom:0;padding:90px var(--gut) clamp(22px,calc(2.6*var(--vw)),50px);padding-left:max(var(--gut),calc((100*var(--vw) - 1360px)/2));background:linear-gradient(transparent,rgba(0,0,0,.78))}
-.dig figcaption{background:radial-gradient(ellipse 50% 98% at 0 100%,rgba(0,0,0,.92),rgba(0,0,0,.7) 60%,transparent);text-shadow:0 1px 3px rgba(0,0,0,.8),0 1px 14px rgba(0,0,0,.8)}.dig figcaption p{max-width:40ch}
+.dig figcaption{background:radial-gradient(ellipse 46% 100% at 14% 100%,rgba(0,0,0,.92),rgba(0,0,0,.7) 60%,transparent);text-shadow:0 1px 3px rgba(0,0,0,.8),0 1px 14px rgba(0,0,0,.8)}.dig figcaption p{max-width:40ch}
 .clip h3{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(26px,calc(2.6*var(--vw)),42px);line-height:1.1;letter-spacing:-.015em}.clip p{max-width:52ch;margin-top:8px}
 .clip button{position:absolute;z-index:1;right:var(--gut);bottom:clamp(22px,calc(2.6*var(--vw)),50px);min-height:44px;padding:0 16px;font:600 15px Archivo,sans-serif;color:#fff;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.5);border-radius:6px;cursor:pointer}.clip button:hover{background:#000}
 @media(max-width:760px){.clip video{aspect-ratio:1}.clip [data-clip=dig]{aspect-ratio:59/54}.clip figcaption,.dig figcaption{position:static;background:none;padding:18px var(--gut) 34px;text-shadow:none}.clip button{top:12px;bottom:auto;right:12px}}
