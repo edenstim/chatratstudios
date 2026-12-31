@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chatrat Studios</title>
-<meta name="claude:search" content="Website of a small game studio named for the chat piles of Picher, Oklahoma. A navy and off-white logo beside a photo of a layered chat pile cliff, where the studio’s name comes from, a short history of the town with its population drawn as shrinking piles, a section on Picher 1984, a free online version of the town, the studio’s space mining game, Solwright, and Watchflame, its voice chat app for gaming groups.">
+<meta name="claude:search" content="Website of a small game studio named for the chat piles of Picher, Oklahoma. It opens on a photo of a layered chat pile cliff with blowing dust and light that turns from day to night by itself. A drawn film in a player then tells the story of the mining town from 1913 to today in under a minute, and sections with game clips show Picher 1984, the space game Solwright and the voice chat app Watchflame.">
 <meta name="description" content="Chatrat Studios is a game studio named for the chat piles of Picher, Oklahoma, a lead and zinc mining town that is gone now.">
 <link rel="canonical" href="https://www.chatratstudios.com/">
 <meta property="og:type" content="website">
@@ -13,69 +13,54 @@
 <meta property="og:description" content="A game studio named for the chat piles of Picher, Oklahoma.">
 <meta property="og:image" content="https://www.chatratstudios.com/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#22384a">
+<meta name="theme-color" content="#17130f">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <main id="main">
 
-<section class="hero split clf" id="top">
-  <div class="bar"><a href="#top" class="logo"><img src="img/header-for-light.svg" width="1965" height="368" alt="Chatrat Studios"></a>
-  <nav aria-label="Page sections"><a href="#name" class="wide">The name</a><a href="#picher">Picher</a><a href="#picher1984">Picher 1984</a><a href="#game">Solwright</a><a href="#watchflame">Watchflame</a></nav></div>
-  <div class="row"><div class="say">
-    <h1>A game studio named for the chat piles of Picher, Oklahoma</h1>
-    <p>That isn’t a hill. It’s chat, the gravel left behind by more than fifty years of lead and zinc mining. The town that stood around it is gone.</p>
-  </div>
-  <img src="img/cliff.webp" srcset="img/cliff-1100.webp 1100w, img/cliff.webp 1920w" sizes="(max-width: 760px) 100vw, (min-width: 1920px) 1152px, 60vw" width="1920" height="1341" alt="A cliff of layered mining gravel worn into deep columns, with bare branches in front"></div>
-</section>
-
-<section class="name" id="name">
-  <div class="in two">
-    <div>
-      <h2>“Chat rat” used to be an insult</h2>
-      <p>It was a slur for people who grew up in Picher, among the piles. Later, people from the town took the name for themselves.</p>
-      <p>Chatrat Studios was started by someone from Picher. The name is our way of saying where we come from.</p>
+<section class="open" id="top">
+  <div class="bar"><a href="#top" class="logo"><img src="img/header-for-dark.svg" width="1965" height="368" alt="Chatrat Studios"></a>
+  <nav aria-label="Page sections"><a href="#picher">Picher</a><a href="#name" class="wide">The name</a><a href="#picher1984">Picher 1984</a><a href="#game">Solwright</a><a href="#watchflame">Watchflame</a></nav></div>
+  <div class="scene">
+    <img src="img/ridge-still.webp" srcset="img/ridge-still-1100.webp 1100w, img/ridge-still.webp 1920w" sizes="(min-width: 1920px) 1920px, 100vw" width="1920" height="1470" alt="A cliff of layered mining gravel worn into deep columns, with bare branches in front">
+    <div class="say">
+      <h1>A game studio named for the chat piles of Picher, Oklahoma</h1>
+      <p>That isn’t a hill. It’s chat, the gravel left behind by more than fifty years of lead and zinc mining. The town that stood around it is gone.</p>
     </div>
-    <div>
-      <h3>What chat is</h3>
-      <p>Miners brought up rock, and mills crushed it to get the lead and zinc out. Everything else was dumped in piles that towered over the town.</p>
-      <p>People climbed them, sledded down them and had picnics on them. The piles were also laced with lead. About 30 million tons of chat are still in the area.</p>
+    <button type="button" class="hold" hidden>Pause</button>
+  </div>
+</section>
+
+<section class="story" id="picher">
+  <div class="intro"><h2>The piles outlasted the town</h2><p>Watch what happened to Picher, Oklahoma, in under a minute.</p></div>
+  <div class="player">
+    <canvas aria-hidden="true" hidden></canvas>
+    <b class="year" aria-hidden="true" hidden></b>
+    <article class="step" data-key="0" data-secs="2.6"><div><h3 class="card">Picher, Oklahoma</h3><p>A mining town, from start to finish.</p></div></article>
+    <article class="step" data-key="1" data-secs="4.2" data-year="1913" data-tick="1913" id="y1913"><div><h3>1913</h3><p>Lead and zinc are found on Harry Crawfish’s claim, and a town goes up around the mines.</p></div></article>
+    <article class="step low" data-key="2" data-secs="4.8" data-year="1918" data-tick="1913"><div><h3 class="card">What chat is</h3><p>Mills crush the rock to get the lead and zinc out. Everything else is dumped in piles. That’s chat.</p></div></article>
+    <article class="step" data-key="3" data-secs="5.4" data-year="1926" data-tick="1926" id="y1926"><div><h3>1926</h3><p>14,252 people live in Picher. They climb the piles and sled down them. The chat is laced with lead.</p></div></article>
+    <article class="step" data-key="4" data-secs="5.6" data-year="1967" data-tick="1967" id="y1967"><div><h3>1967</h3><p>Mining stops, and so do the pumps. The mines fill with water, and in 1973 it comes up out of the ground.</p></div></article>
+    <article class="step" data-key="5" data-secs="4.2" data-year="1983" data-tick="1983" id="y1983"><div><h3>1983</h3><p>The area goes on the federal Superfund list of the most polluted places in the country.</p></div></article>
+    <article class="step" data-key="5.2" data-secs="4.2" data-year="1994" data-tick="1983" id="y1994"><div><h3>1994</h3><p>Blood tests find too much lead in about 35 percent of the Native children tested.</p></div></article>
+    <article class="step" data-key="6" data-secs="5.4" data-year="2006" data-tick="2006" id="y2006"><div><h3>2006</h3><p>A study finds much of the town could cave in. The state starts buying homes so people can leave.</p></div></article>
+    <article class="step" data-key="7" data-secs="4.4" data-year="2008" data-tick="2008" id="y2008"><div><h3>2008</h3><p>On May 10 an EF4 tornado hits the south side of town. Six people are killed.</p></div></article>
+    <article class="step" data-key="8" data-secs="5" data-year="2009" data-tick="2009" id="y2009"><div><h3>2009</h3><p>The last 11 seniors graduate. On September 1 the city shuts down. A year later, 20 people are left.</p></div></article>
+    <article class="step" data-key="9" data-secs="5.6" data-year="2026" data-tick="Today" id="today"><div><h3>Today</h3><p>The Quapaw Nation, the state and the EPA are still cleaning up. People still come back for a Christmas parade.</p></div></article>
+    <article class="step" data-key="10" data-secs="5.6" data-tick="The name" id="name"><div><h3 class="card">“Chat rat” used to be an insult</h3><p>It was a slur for people who grew up among the piles. Later they took the name for themselves.</p><p>Chatrat Studios was started by someone from Picher.</p><img class="sign" src="img/logo-for-dark.svg" width="1232" height="472" alt=""></div></article>
+    <button type="button" class="start" aria-label="Play the story" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+    <div class="ctl" role="group" aria-label="Player" hidden>
+      <div class="seek" role="slider" tabindex="0" aria-label="Place in the story" aria-valuemin="0"><i></i></div>
+      <button type="button" class="play" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button>
+      <span class="time"></span>
+      <span class="yrs"></span>
+      <button type="button" class="full" aria-label="Full screen" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5v2.4H6.4V9zM15 4h5v5h-2.4V6.4H15zM4 15h2.4v2.6H9V20H4zM17.6 15H20v5h-5v-2.4h2.6z"/></svg></button>
     </div>
-  </div>
-</section>
-
-<section class="town" id="picher">
-  <div class="in">
-    <h2>The piles outlasted the town</h2>
-    <p>Each pile here is sized by how many people lived in Picher that year.</p>
-  </div>
-  <svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="pile" viewBox="0 0 100 27" preserveAspectRatio="none"><path fill="#d3c4b2" d="M0 27C7 25 13 20 23 18 36 15 43 6 57 2 66-.6 75 .2 80 4 87 10 92 20 100 27Z"/><path fill="#a99882" d="M70 .6C74 .8 78 2 80 4 87 10 92 20 100 27H84C80 18 78 9 70 .6Z"/><path fill="none" stroke="#bba98f" stroke-width=".5" d="M44 10C50 9 54 6 61 6M38 15C46 14 52 11 64 11M57 16C62 15 66 15 71 16"/></symbol></svg>
-  <ul class="piles">
-    <li style="--r:1"><svg aria-hidden="true"><use href="#pile"/></svg><p><b>14,252</b> people in 1926</p></li>
-    <li style="--r:.6406"><svg aria-hidden="true"><use href="#pile"/></svg><p><b>5,848</b> in 1940</p></li>
-    <li style="--r:.4232"><svg aria-hidden="true"><use href="#pile"/></svg><p><b>2,553</b> in 1960</p></li>
-    <li style="--r:.3392"><svg aria-hidden="true"><use href="#pile"/></svg><p><b>1,640</b> in 2000</p></li>
-    <li style="--r:.0375"><svg aria-hidden="true"><use href="#pile"/></svg><p><b>20</b> in 2010</p></li>
-  </ul>
-</section>
-
-<section class="years">
-  <div class="in">
-    <h2>What happened to Picher</h2>
-    <ol>
-      <li><b>1913</b><p>Lead and zinc are found on the claim of Harry Crawfish. A town goes up around the mines, and in 1918 it becomes a city.</p></li>
-      <li><b>1967</b><p>Mining stops, and so do the pumps that kept the mines dry. Six years later, mine water starts coming up out of the ground.</p></li>
-      <li><b>1983</b><p>The Tar Creek area, with Picher in it, goes on the federal Superfund list of the most polluted places in the country.</p></li>
-      <li><b>1994</b><p>Blood tests by the Indian Health Service find too much lead in about 35 percent of the Native children tested.</p></li>
-      <li><b>2006</b><p>A study finds much of the town could cave into the mines below. The state starts buying people’s homes so they can leave.</p></li>
-      <li><b>2008</b><p>On May 10 an EF4 tornado hits the south side of town. Six people are killed.</p></li>
-      <li><b>2009</b><p>The last class of Picher-Cardin High School graduates, 11 students. On September 1 the city shuts down.</p></li>
-      <li><b>Today</b><p>The Quapaw Nation, the state and the EPA are still cleaning up. And people from Picher still come back for a Christmas parade.</p></li>
-    </ol>
   </div>
 </section>
 
@@ -102,19 +87,31 @@
     <div>
       <h2><img src="img/solwright.png" width="1100" height="125" alt="Solwright"></h2>
       <p class="big">Our space game is about mining, too.</p>
+    </div>
+    <div>
       <p>Start on an asteroid with a suit and a mining laser. Dig up ore, build a base, then design a ship block by block and fly it across the solar system.</p>
       <p>In development for PC. The Steam page is on its way.</p>
     </div>
-    <dl>
-      <div><dt>Dig anywhere</dt><dd>Every asteroid and every world you can land on can be dug, and your holes stay where you left them.</dd></div>
-      <div><dt>Build your own ship</dt><dd>Blocks in three sizes and dozens of shapes, with windows, airtight rooms and the engines you choose.</dd></div>
-      <div><dt>Land on 26 worlds</dt><dd>From Mercury to Pluto, each with its own ground and gravity, alone or in online co-op.</dd></div>
-    </dl>
   </div>
   <picture>
     <source media="(max-width: 760px)" srcset="img/moon-phone.jpg">
     <img src="img/moon-2200.jpg" srcset="img/moon-2200.jpg 2200w, img/moon-3840.jpg 3840w" sizes="(min-width: 1920px) 1920px, 100vw" loading="lazy" alt="An astronaut in a white and orange suit stands beside a grey and orange ship on the pale, rocky Moon, with a small Earth in the black sky">
   </picture>
+  <figure class="clip dig">
+    <video data-clip="dig" data-still="video/dig-still.jpg" poster="video/dig.jpg" muted loop playsinline preload="none" width="1920" height="804" aria-label="An astronaut flies over a cratered asteroid on suit jets, stops above a gold deposit and digs a pit out of it with a mining laser"></video>
+    <button type="button" hidden>Pause</button>
+    <figcaption><h3>Dig anywhere</h3><p>Every asteroid and every world you can land on can be dug, and your holes stay where you left them.</p></figcaption>
+  </figure>
+  <figure class="clip">
+    <video data-clip="ship" poster="video/ship.jpg" muted loop playsinline preload="none" width="1920" height="804" aria-label="A dark ship with yellow stripes flies past through an asteroid belt, then lifts off from Mars"></video>
+    <button type="button" hidden>Pause</button>
+    <figcaption><h3>Build your own ship</h3><p>Blocks in three sizes and dozens of shapes, with windows, airtight rooms and the engines you choose.</p></figcaption>
+  </figure>
+  <figure class="clip">
+    <video data-clip="worlds" poster="video/worlds.jpg" muted loop playsinline preload="none" width="1920" height="804" aria-label="An astronaut walks on Mars, on the Moon, in a forest on Earth and on ice under Jupiter"></video>
+    <button type="button" hidden>Pause</button>
+    <figcaption><h3>Land on 26 worlds</h3><p>From Mercury to Pluto, each with its own ground and gravity, alone or in online co-op.</p></figcaption>
+  </figure>
 </section>
 
 <section class="flame" id="watchflame">
@@ -139,10 +136,13 @@
       <p><a href="mailto:support@chatratstudios.com">support@chatratstudios.com</a></p>
     </div>
     <div>
-      <p>Chat pile photo: <a href="https://commons.wikimedia.org/wiki/File:Chat_Pile_at_Picher,_Oklahoma_Superfund_Site.jpg">“Chat Pile at Picher, Oklahoma Superfund Site”</a> by Kelly K, 2006, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Cropped to fit. Moon picture: made with Solwright, with Earth and stars from NASA maps. Picher 1984 pictures: taken in the game, map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
+      <p>Chat pile photo: <a href="https://commons.wikimedia.org/wiki/File:Chat_Pile_at_Picher,_Oklahoma_Superfund_Site.jpg">“Chat Pile at Picher, Oklahoma Superfund Site”</a> by Kelly K, 2006, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Our version has a new sky, moving light and dust, and is shared under the same license. Moon picture: made with Solwright, with Earth and stars from NASA maps. Picher 1984 pictures: taken in the game, map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors.</p>
       <p>Picher’s history: <a href="https://www.okhistory.org/publications/enc/entry?entry=PI002">Oklahoma Historical Society</a>, <a href="https://oklahoma.gov/deq/divisions/land-protection/cleanup-redevelopment/superfund/tar-creek-superfund-site.html">Oklahoma DEQ</a>, <a href="https://www.weather.gov/tsa/weather-event_may10_2008pichertornado">National Weather Service</a>, <a href="https://www.npr.org/2007/02/11/7357401/oklahoma-mining-town-a-victim-of-its-success">NPR</a>, <a href="https://www.aol.com/news/ghost-town-revival-163015897.html">“A ghost town revival”</a> and <a href="https://en.wikipedia.org/wiki/Picher,_Oklahoma">Wikipedia</a>.</p>
     </div>
   </div>
 </footer>
+<script src="js/ridge.js" defer></script>
+<script src="js/story.js" defer></script>
+<script src="js/clips.js" defer></script>
 </body>
 </html>
